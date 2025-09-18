@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Lab Interacción HTML</title>
+<style>
+        #burgerTitle {
+        font-size: 24px;
+        font-weight: bold;
+    }
+</style>
+</head>
+<body>
+<h1 onclick="alert('ES HORA DE UNA HAMBURGUESA')">¡VEN A BURGER TOWN!</h1>
+<script>
+    document.getElementById("h1").addEventListener("click", function() {
+    console.log("Alguien hizo clic en BURGER TOWN!");
+    });
+</script>
+<hr>
+<h2 id="burgerTitle">¡Una imagen de una HAMBURGUESA!
+</h2>
+
+<img src="imagenes/hamburguesa.png" alt="Hamburguesa deliciosa" width="250">
+
+<p>
+    Haz clic en la palabra 
+    <span id="arroz" style="color:blue;">¡ARROZ!</span>
+</p>
+
+<script>
+    document.getElementById("arroz").addEventListener("click", function() {
+    document.getElementById("burgerTitle").style.color = "red";
+    });
+</script>
+
+</body>
+</html>
